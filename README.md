@@ -11,10 +11,12 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=harshitnub077&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&border_radius=12" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshitnub077&theme=github-dark&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=harshitnub077'&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
+  <img width="48%" src="https://nirzak-streak-stats.vercel.app/?user=harshitnub077'&theme=dark&hide_border=false" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitnub077'&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact"
 </p>
 
 ---
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
