@@ -3,7 +3,6 @@
 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,github,firebase,vercel,vscode" />
   <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,firebase,vercel,expressjs,mongodb,sass,tailwind" />
 </p>
 
