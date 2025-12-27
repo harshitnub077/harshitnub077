@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-**harshitnub077/harshitnub077** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...# 💫 About Me:
+# 💫 About Me:
 2nd-year B.Tech CSE undergrad at Newton School of Technology, specializing in AI & ML.<br>UI/UX Designer and MERN Stack Developer passionate about building real-time, impactful products.<br>Currently working on ConsciousFeed and Philomath, learning by building and improving every day.<br>Obsessed with growth — I’ll work, learn, and work again until I become unstoppable.
 
 
@@ -28,9 +19,3 @@ Here are some ideas to get you started:
 [![](https://visitcount.itsvg.in/api?id=harshitnub077&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
