@@ -11,8 +11,8 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Omc12&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&border_radius=12" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Omc12&theme=github-dark&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=harshitnub077&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&border_radius=12" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshitnub077&theme=github-dark&hide_border=true" />
 </p>
 
 ---
