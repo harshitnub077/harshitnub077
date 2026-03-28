@@ -8,14 +8,6 @@
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-
-  <img width="48%" src="https://nirzak-streak-stats.vercel.app/?user=harshitnub077'&theme=dark&hide_border=false" />
-</p>
-
----
 
 <div align="center">
   <a href="https://www.buymeacoffee.com/kevcui" target="_blank">
