@@ -8,12 +8,5 @@ On the development side I build responsive applications using React, Next.js, an
   <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,firebase,vercel,expressjs,mongodb,sass,tailwind" />
 </p>
 
----
 
-
-<div align="center">
-  <a href="https://www.buymeacoffee.com/kevcui" target="_blank">
-    <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/source.gif" width="280" height="auto" />
-  </a>
-</div>
 
