@@ -1,6 +1,4 @@
-2nd-year B.Tech CSE undergrad at Newton School of Technology, specializing in AI & ML.<br>UI/UX Designer and MERN Stack Developer passionate about building real-time, impactful products.<br>Currently working on ConsciousFeed and Philomath, learning by building and improving every day.<br>Obsessed with growth
-
-
+I’m a Machine Learning enthusiast and Full-Stack Developer focused on building data-driven applications and scalable web systems. I work on projects like stock prediction models, environmental monitoring tools, and time-series analysis while actively learning core ML concepts and frameworks. On the development side, I build responsive applications using React, Next.js, and TailwindCSS, with backend systems powered by Node.js, Express.js, and FastAPI. I’m passionate about combining data and software engineering to create practical solutions for real-world problems.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,firebase,vercel,expressjs,mongodb,sass,tailwind" />
