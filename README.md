@@ -1,3 +1,6 @@
+## hi there
+---
+
 I’m a Machine Learning enthusiast and Full-Stack Developer focused on building data-driven applications and scalable web systems. I work on projects like stock prediction models, environmental monitoring tools, and time-series analysis while actively learning core ML concepts and frameworks. On the development side, I build responsive applications using React, Next.js, and TailwindCSS, with backend systems powered by Node.js, Express.js, and FastAPI. I’m passionate about combining data and software engineering to create practical solutions for real-world problems.
 
 <p align="center">
