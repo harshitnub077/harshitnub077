@@ -1,4 +1,4 @@
-## 🚀 ML Enthusiast & Full-Stack Developer | Turning Data into Applications
+## 🚀 ML Engineer & Full-Stack Developer | Turning Data into Applications
 
 I’m a Machine Learning enthusiast and Full-Stack Developer focused on building data-driven applications and scalable web systems. I work on projects like stock prediction models, environmental monitoring tools, and time-series analysis while actively learning core ML concepts and frameworks. 
 
