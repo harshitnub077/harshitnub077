@@ -28,3 +28,6 @@ Building systems that survive past the demo — autonomous agentic RAG architect
 ├── Infrastructure & Stores : PostgreSQL · Prisma ORM · Docker · Linux · CNCF Ecosystem · Git CI/CD
 └── Core Focus Areas        : Autonomous Agents · Distributed Systems · Deterministic LLM Pipelines
 ```
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,firebase,vercel,expressjs,mongodb,sass,tailwind" />
+</p>
