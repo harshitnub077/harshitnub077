@@ -21,12 +21,10 @@ Deployed models as FastAPI services in Docker with CI/CD, in a team of engineers
 
 ### Open source
 
-**100 merged PRs** · [66 in Kubescape](https://github.com/search?q=org%3Akubescape+author%3Aharshitnub077+is%3Apr+is%3Amerged&type=pullrequests), a CNCF Kubernetes security platform · [24 in Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitnub077), from the Linux Foundation
+**105+ merged PRs** · [66 in Kubescape](https://github.com/search?q=org%3Akubescape+author%3Aharshitnub077+is%3Apr+is%3Amerged&type=pullrequests), a CNCF Kubernetes security platform · [24 in Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitnub077), from the Linux Foundation
 
 - **AI agent security:** built the check that finds [AI tool servers with no authentication](https://github.com/kubescape/regolibrary/pull/1014), including both in a default Kagent 1.0 install
 - **Silent failures:** fixed a [test runner](https://github.com/kubescape/regolibrary/pull/1006) that passed security rules which could never find anything in a real scan
-- **Cloud access:** added [passwordless Azure sign-in](https://github.com/kubescape/kubevuln/pull/1163), so private images can be scanned without stored pull secrets
-- **Permissions:** closed a gap in FOSSology's API that let [read-only users change or delete](https://github.com/fossology/fossology/pull/3884) copyright findings
 - **Crashes:** guarded [30+ Bluetooth functions](https://github.com/zephyrproject-rtos/zephyr/pull/117078) in Zephyr that could crash the device when no media player was registered
 - **Concurrency:** fixed a [race in Zephyr's message queues](https://github.com/zephyrproject-rtos/zephyr/pull/117413) that let two threads create duplicate queues with the same name
 
@@ -40,7 +38,7 @@ A semantic cache reuses answers to similar requests, and three LLM providers bac
 
 ### Recognition
 
-Shortlisted for Amazon ML Summer School 2026 · Finalist, top 8 nationally, at the IIT Roorkee Cognizance Hackathon
+Amazon ML Summer School 2026 · Finalist, top 8 nationally, at the IIT Roorkee Cognizance Hackathon
 
 ### Stack
 
