@@ -11,7 +11,7 @@ B.Tech CSE (AI/ML), Newton School of Technology, 2028. **Open to AI/ML engineeri
 - **FlyRank AI** · Machine Learning Engineering Intern<br>Built a 5-stage search ranking pipeline where a model ships only if it beats the baseline
 - **PM Accelerator** · AI/ML Software Engineer Intern<br>Built RAG workflows and deployed models with FastAPI and Docker
 
-#### Open source · 100 merged PRs
+#### Open source · 100+ merged PRs
 
 - **[Kubescape](https://github.com/kubescape)** (CNCF) · [66 merged](https://github.com/search?q=org%3Akubescape+author%3Aharshitnub077+is%3Apr+is%3Amerged&type=pullrequests)<br>Security checks for AI agents: [unauthenticated MCP servers](https://github.com/kubescape/regolibrary/pull/1014), [plaintext endpoints](https://github.com/kubescape/regolibrary/pull/1132)
 - **[Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr)** (Linux Foundation) · [24 merged](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitnub077)<br>Concurrency and crash fixes in C: [message queue race](https://github.com/zephyrproject-rtos/zephyr/pull/117413), [ESP32 audio driver lockup](https://github.com/zephyrproject-rtos/zephyr/pull/117645)
@@ -25,6 +25,6 @@ B.Tech CSE (AI/ML), Newton School of Technology, 2028. **Open to AI/ML engineeri
 
 #### Recognition
 
-Amazon ML Summer School 2026, shortlisted · IIT Roorkee Cognizance Hackathon, top 8 nationally
+Amazon ML Summer School 2026 · IIT Roorkee Cognizance Hackathon, top 8 nationally
 
 <sub>Python · Go · C · TypeScript · PyTorch · scikit-learn · LangGraph · FastAPI · Docker · Kubernetes</sub>
